@@ -1,5 +1,4 @@
-header, footer, nav, main, article, section, figure, figcaption, h1, h2, h3, ul, li, body, div, p, img
-{
+header, footer, nav, main, article, section, figure, figcaption, h1, h2, h3, ul, li, body, div, p, img {
    margin: 0;
    padding: 0;
    font-size: 100%;
@@ -7,43 +6,19 @@ header, footer, nav, main, article, section, figure, figcaption, h1, h2, h3, ul,
    border: 0;
 }
 
-header, footer {
-  color: #213643;
-  background-color: white;
-}
-nav {
-  background-color: #728B96;
-}
-
-h1, h2, h3 {
- font-family: Georgia, Cambria, "Times New Roman", cursive;
-}
-h1 { font-size: 250%; }
-h2 { font-size: 150%; }
-h3 { font-size: 125% } 
-
 body {
- font-family: Helvetica, Arial, sans-serif;
+   font-family: Lato, Helvetica, Arial, sans-serif;
+   font-size: 100%;
 }
 
-#reviews {
-   border-bottom: solid 3pt #213643;
-   color: #ed8030;
-}
-.first {
-   color: #728B96;
-   font-style: italic;
+header, footer {
+   color: white;
+   background-color: #213643;
 }
 
-a:link {
-   font-weight: bold;
-   color: #47B3D7;
-}
-a:visited {
-   color: #BB78FF;
-}
-a:hover {
-   background-color: #FFFFCC;
+nav {
+   background-color: #728B96;
+   padding: 0.25em;
 }
 
 nav ul li {
@@ -51,11 +26,61 @@ nav ul li {
    display: inline;
    margin: 1em;
 }
-nav {
-   padding: 0.25em;
-}
+
 nav a {
    padding: 0.25em;
+}
+
+a:link {
+   font-weight: bold;
+   color: #47B3D7;
+}
+
+a:visited {
+   color: #BB78FF;
+}
+
+a:hover {
+   background-color: #FFFF99;
+}
+
+h1, h2, h3 {
+   font-family: Lobster, Georgia, Cambria, "Times New Roman", serif;
+}
+
+h1 {
+   font-size: 24px;
+   font-size: 1.5rem;
+}
+
+h2 {
+   font-size: 18px;
+   font-size: 1.125rem;
+}
+
+h3 {
+   font-size: 16px;
+   font-size: 1rem;
+}
+
+p {
+   font-size: 16px;
+   font-size: 1rem;
+}
+
+h3#reviews {
+   border-bottom: solid 3pt #213643;
+   color: #ed8030;
+}
+
+.first {
+   color: #728B96;
+   font-style: italic;
+}
+
+.first, figcaption, h3+p {
+   font-size: 14px;
+   font-size: .875rem;
 }
 
 figure {
@@ -63,9 +88,6 @@ figure {
    background-color: #EEEEEE;
    padding: 1.5em;
    border: solid 1px #999999;
-}
-h3+p+p { 
-   margin: 2em;
 }
 
 figure div {
@@ -76,11 +98,13 @@ figure div {
    background-color: #9FAAB0;
    border: solid 1px #999999;
    border-radius: 4px;
-   -webkit-border-radius: 4px;
-   background-image: url(images/gray-gradient.gif);
-   background-repeat: repeat-x;
 }
 
-
-
-
+span.share {
+   display: inline-block;
+   background: url(images/glyphicons-halflings.png) no-repeat;
+   width: 14px;
+   height: 14px;
+   background-position: -120px -72px;
+   padding-right: 5px;
+}
