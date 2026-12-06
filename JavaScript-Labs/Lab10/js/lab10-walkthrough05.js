@@ -1,1 +1,8 @@
-// JavaScript cho Walkthrough 05.
+$(function () {
+    // create a new DOM element
+    var img = $('<img src="images/art/thumbs/13030.jpg" >');
+    var panel = $('.panel');
+    img.insertBefore(panel);
+});
+/* put your DOM code here */
+
