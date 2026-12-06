@@ -2,7 +2,7 @@ $(function() {
     $('.animLoading').hide();
     $("#consume").click(function() {
         $('.animLoading').show();
-var url = "https://randyconnolly.com";
+        var url = "https://randyconnolly.com" + "/funwebdev/services/travel/cities.php";
         $.get(url)
             .done(function(data) {
                 $.each(data, function(index, value) {
