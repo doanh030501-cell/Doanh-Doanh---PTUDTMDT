@@ -3,85 +3,77 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>JavaScript Labs - Đoàn Doanh Doanh</title>
-    <link rel="stylesheet" href="css/style.css">
+    <title>Lab 09 - Đoàn Doanh Doanh</title>
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
     <header class="hero-header">
         <div class="container">
-            <img src="../CSS-CoBan/avatar.jpg" alt="Ảnh đại diện Đoàn Doanh Doanh" class="avatar" onerror="this.src='https://ui-avatars.com'">
-            <h1>Thực Hành Chương 4: JavaScript</h1>
-            <p class="subtitle" id="greeting-text">Học phần: Phát triển ứng dụng Thương mại điện tử - UEH</p>
-            <div class="student-card">
-                <p><strong>Họ và tên:</strong> Đoàn Doanh Doanh</p>
-                <p><strong>Mã số sinh viên:</strong> 33241026149</p>
-                <p><strong>Lớp học phần:</strong> 26C3INF50902701</p>
-                <p><strong>Trường:</strong> Đại học Kinh tế TP. Hồ Chí Minh (UEH)</p>
-                <p><strong>GitHub cá nhân:</strong> <a href="https://github.com" target="_blank">github.com</a></p>
-            </div>
+            <h1>Bài Thực Hành Lab 09</h1>
+            <p class="subtitle">JavaScript 2: DOM and Events | MSSV: 33241026149</p>
+            <a href="../index.html" class="btn-link">← Quay về trang chủ</a>
         </div>
     </header>
 
     <main class="container">
         <section class="card-section">
-            <h2>1. Giới Thiệu Về Bài Thực Hành</h2>
-            <p>Nếu HTML tạo khung xương và CSS định hình giao diện thì JavaScript chính là yếu tố giúp trang web trở nên sống động và phản hồi lại thao tác của người dùng. Chuỗi 03 bài Lab này được thực hiện nhằm rèn luyện kỹ năng lập trình phía giao diện (Front-end), giúp mình biết cách xử lý dữ liệu, tương tác trực tiếp với các thẻ HTML và ứng dụng thư viện jQuery để xây dựng các tính năng thực tế cho website Thương mại điện tử.</p>
-        </section>
-
-        <section class="labs-section">
-            <h2>2. Danh Sách Các Bài Thực Hành</h2>
+            <h2>Danh sách các Exercise trong Lab 09</h2>
+            <p style="margin-bottom: 20px;">Chọn từng bài tập bên dưới để xem kết quả chạy thực tế trên trình duyệt:</p>
             <div class="labs-grid">
-                <article class="lab-card">
-                    <span class="badge">Lab 08</span>
-                    <h3>JavaScript 1: Language Foundations</h3>
-                    <p>Nền tảng ngôn ngữ lập trình JavaScript, xử lý dữ liệu và cấu trúc điều khiển.</p>
-                    <a href="Lab08/index.html" class="btn-link">Truy cập Lab 08 →</a>
-                </article>
+                <div class="lab-card">
+                    <span class="badge">Exercise 9.1</span>
+                    <h3>Basic DOM Selection</h3>
+                    <p>Truy xuất phần tử HTML bằng getElementById, getElementsByTagName, querySelectorAll và đổi màu nền.</p>
+                    <a href="lab09-walkthrough01.html" target="_blank" class="btn-link">Xem bài làm</a>
+                </div>
 
-                <article class="lab-card">
-                    <span class="badge">Lab 09</span>
-                    <h3>JavaScript 2: DOM and Events</h3>
-                    <p>Thao tác cây cấu trúc DOM, bắt sự kiện người dùng và kiểm tra dữ liệu Form.</p>
-                    <a href="Lab09/index.html" class="btn-link">Truy cập Lab 09 →</a>
-                </article>
+                <div class="lab-card">
+                    <span class="badge">Exercise 9.2</span>
+                    <h3>DOM Family Relations</h3>
+                    <p>Duyệt các nút con (childNodes) trong cây DOM và tô màu xanh cho các thẻ phần tử.</p>
+                    <a href="lab09-walkthrough02.html" target="_blank" class="btn-link">Xem bài làm</a>
+                </div>
 
-                <article class="lab-card">
-                    <span class="badge">Lab 10</span>
-                    <h3>JavaScript 3: jQuery</h3>
-                    <p>Sử dụng bộ chọn jQuery, tạo hiệu ứng chuyển động và gửi nhận dữ liệu AJAX/GET.</p>
-                    <a href="Lab10/index.html" class="btn-link">Truy cập Lab 10 →</a>
-                </article>
+                <div class="lab-card">
+                    <span class="badge">Exercise 9.3</span>
+                    <h3>Modifying the DOM</h3>
+                    <p>Tạo mới thẻ văn bản (createElement) chèn vào trang và xóa bỏ phần tử danh sách (removeChild).</p>
+                    <a href="lab09-walkthrough03.html" target="_blank" class="btn-link">Xem bài làm</a>
+                </div>
+
+                <div class="lab-card">
+                    <span class="badge">Exercise 9.4</span>
+                    <h3>Simple Event Handling</h3>
+                    <p>Bắt sự kiện rê chuột (mouseover/mouseout) đổi màu ảnh và bấm nút ẩn/hiện nội dung có độ trễ.</p>
+                    <a href="lab09-walkthrough04.html" target="_blank" class="btn-link">Xem bài làm</a>
+                </div>
+
+                <div class="lab-card">
+                    <span class="badge">Exercise 9.5 – 9.6</span>
+                    <h3>Load Events & Debugging</h3>
+                    <p>Sử dụng sự kiện window load và bắt sự kiện chuột trên từng hộp movingDiv.</p>
+                    <a href="lab09-walkthrough05.html" target="_blank" class="btn-link">Xem bài làm</a>
+                </div>
+
+                <div class="lab-card">
+                    <span class="badge">Exercise 9.7</span>
+                    <h3>Working with Forms</h3>
+                    <p>Đổi màu nền ô nhập liệu khi người dùng nhấn vào (focus) và trả lại màu trắng khi rời đi (blur).</p>
+                    <a href="lab09-walkthrough07.html" target="_blank" class="btn-link">Xem bài làm</a>
+                </div>
+
+                <div class="lab-card">
+                    <span class="badge">Exercise 9.8</span>
+                    <h3>Form Validation</h3>
+                    <p>Kiểm tra dữ liệu trống khi bấm nút Register, chặn gửi form và hiện khung thông báo lỗi.</p>
+                    <a href="lab09-walkthrough08.html" target="_blank" class="btn-link">Xem bài làm</a>
+                </div>
             </div>
-        </section>
-
-        <section class="card-section">
-            <h2>3. Kiến Thức & Kỹ Năng Đã Tiếp Thu</h2>
-            <div class="knowledge-list">
-                <div class="knowledge-item">
-                    <h3>Lab 08 – Nền tảng JavaScript (Language Foundations)</h3>
-                    <p>Mình đã nắm được cách nhúng mã JavaScript vào trang HTML và sử dụng công cụ Browser Console để kiểm tra lỗi. Qua các bài tập, mình biết cách khai báo biến, viết hàm và làm việc với chuỗi (String), ngày tháng (Date), mảng (Array) cùng đối tượng (Object) để lưu trữ thông tin sản phẩm.</p>
-                </div>
-                <div class="knowledge-item">
-                    <h3>Lab 09 – Thao tác DOM và Sự kiện (DOM and Events)</h3>
-                    <p>Mình học được cách dùng JavaScript để truy xuất và thay đổi nội dung, màu sắc hoặc thêm/xóa phần tử HTML trên trang web. Quan trọng nhất là kỹ năng lắng nghe thao tác của người dùng (như bấm nút click, rê chuột) và kiểm tra tính hợp lệ của dữ liệu nhập vào biểu mẫu (Form validation).</p>
-                </div>
-                <div class="knowledge-item">
-                    <h3>Lab 10 – Thư viện jQuery</h3>
-                    <p>Mình biết cách tích hợp thư viện jQuery để viết mã ngắn gọn và mượt mà hơn so với JavaScript thuần. Mình đã thực hành chọn nhanh phần tử bằng Selectors, tạo hiệu ứng ẩn/hiện hoặc chuyển động bắt mắt, đồng thời biết cách gửi yêu cầu GET để tải dữ liệu mà không cần tải lại toàn bộ trang.</p>
-                </div>
-            </div>
-        </section>
-
-        <section class="card-section evaluation-box">
-            <h2>4. Tự Đánh Giá Sau Khi Hoàn Thành</h2>
-            <p>Sau khi hoàn thành ba bài Lab, kỹ thuật mình tâm đắc nhất là thao tác DOM kết hợp xử lý sự kiện bằng JavaScript và jQuery. Trong quá trình làm, Lab 09 về kiểm tra dữ liệu Form và quản lý sự kiện khiến mình gặp nhiều thử thách nhất vì phải dự đoán các tình huống người dùng nhập sai hoặc bỏ trống thông tin. Tuy nhiên, kiến thức này rất hữu ích để áp dụng trực tiếp vào website Thương mại điện tử như: kiểm tra lỗi form đặt hàng, cập nhật số lượng và tính tổng tiền giỏ hàng tự động, hay tạo hiệu ứng chuyển đổi hình ảnh sản phẩm. Thời gian tới, mình cần luyện tập thêm kỹ năng gỡ lỗi trên Console và xử lý dữ liệu qua API để web chạy mượt mà hơn.</p>
         </section>
     </main>
 
     <footer>
-        <p>© 2026 Đoàn Doanh Doanh - MSSV: 33241026149 | Lớp: 26C3INF50902701 | UEH</p>
+        <p>© 2026 Đoàn Doanh Doanh - MSSV: 33241026149 | Lớp: 26C3INF50902701</p>
     </footer>
-
-    <script src="js/main.js"></script>
 </body>
 </html>
