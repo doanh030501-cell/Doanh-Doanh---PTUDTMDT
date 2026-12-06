@@ -10,7 +10,7 @@
     <header class="hero-header">
         <div class="container">
             <h1>Bài Thực Hành Lab 08</h1>
-            <p class="subtitle">JavaScript 1: Language Foundations</p>
+            <p class="subtitle">JavaScript 1: Language Foundations | MSSV: 33241026149</p>
             <a href="../index.html" class="btn-link">← Quay về trang chủ</a>
         </div>
     </header>
@@ -18,55 +18,75 @@
     <main class="container">
         <section class="card-section">
             <h2>Danh sách các Exercise trong Lab 08</h2>
-            <p>Dưới đây là tổng hợp các bài tập mình đã thực hành theo tài liệu Lab 08:</p>
-            <br>
+            <p style="margin-bottom: 20px;">Dưới đây là chi tiết từng bài tập mình đã thực hành theo tài liệu Lab 08:</p>
             <div class="labs-grid">
                 <div class="lab-card">
-                    <span class="badge">Exercise 8.2 - 8.5</span>
-                    <h3>Nhúng JS và dùng Console</h3>
-                    <p>Thực hành chèn script trực tiếp, liên kết file hello.js và kiểm tra lỗi bằng F12 Console.</p>
+                    <span class="badge">Exercise 8.2</span>
+                    <h3>Embedded JavaScript</h3>
+                    <p>Nhúng mã JavaScript trực tiếp trong thẻ &lt;head&gt; để kích hoạt hộp thoại thông báo alert("Hello World!").</p>
+                    <a href="lab08-walkthrough02.html" target="_blank" class="btn-link">Xem bài làm</a>
+                </div>
+
+                <div class="lab-card">
+                    <span class="badge">Exercise 8.3</span>
+                    <h3>External JavaScript</h3>
+                    <p>Tạo file JavaScript rời (hello.js) dùng biến đếm count và lệnh document.write() để xuất nội dung ra trang.</p>
+                    <a href="lab08-walkthrough02.html" target="_blank" class="btn-link">Xem bài làm</a>
+                </div>
+
+                <div class="lab-card">
+                    <span class="badge">Exercise 8.4</span>
+                    <h3>Using noscript</h3>
+                    <p>Bổ sung thẻ dự phòng &lt;noscript&gt; ngay sau thẻ &lt;body&gt; để hiển thị thông báo khi trình duyệt tắt JavaScript.</p>
+                    <a href="lab08-walkthrough02.html" target="_blank" class="btn-link">Xem bài làm</a>
+                </div>
+
+                <div class="lab-card">
+                    <span class="badge">Exercise 8.5</span>
+                    <h3>Using the Browser Console</h3>
+                    <p>Tổ chức file vào thư mục js/, kiểm tra lỗi cú pháp và xuất thông báo qua console.log, console.warn, console.error.</p>
                     <a href="lab08-walkthrough02.html" target="_blank" class="btn-link">Xem bài làm</a>
                 </div>
 
                 <div class="lab-card">
                     <span class="badge">Exercise 8.6</span>
-                    <h3>Đối tượng String, Date, Math</h3>
-                    <p>Tạo chuỗi, lấy ngày giờ hệ thống và dùng các hàm tính toán có sẵn.</p>
+                    <h3>Built-in JavaScript Objects</h3>
+                    <p>Thực hành đối tượng String (so sánh == và ===), lấy ngày giờ bằng Date và tính toán với đối tượng Math.</p>
                     <a href="lab08-walkthrough06.html" target="_blank" class="btn-link">Xem bài làm</a>
                 </div>
 
                 <div class="lab-card">
                     <span class="badge">Exercise 8.7</span>
-                    <h3>Mảng và Vòng lặp</h3>
-                    <p>Thêm phần tử vào mảng ngày trong tuần và dùng vòng lặp for tạo bảng lịch 30 ngày.</p>
+                    <h3>Arrays & Loops</h3>
+                    <p>Thêm phần tử vào mảng daysOfWeek bằng push/unshift và dùng vòng lặp for tạo bảng lịch 30 ngày.</p>
                     <a href="lab08-walkthrough07.html" target="_blank" class="btn-link">Xem bài làm</a>
                 </div>
 
                 <div class="lab-card">
                     <span class="badge">Exercise 8.8</span>
-                    <h3>Hàm trong JavaScript</h3>
-                    <p>Viết hàm có tham số truyền vào và phân biệt biến cục bộ, biến toàn cục.</p>
+                    <h3>JavaScript Functions</h3>
+                    <p>Viết hàm outputBox(num) có tham số truyền vào và phân biệt phạm vi biến cục bộ, biến toàn cục.</p>
                     <a href="lab08-walkthrough08.html" target="_blank" class="btn-link">Xem bài làm</a>
                 </div>
 
                 <div class="lab-card">
                     <span class="badge">Exercise 8.9</span>
-                    <h3>Hàm dạng đối tượng</h3>
-                    <p>Viết hàm lồng nhau và truyền hàm ẩn danh để tính thuế đơn hàng.</p>
+                    <h3>Functions as Objects</h3>
+                    <p>Xây dựng hàm lồng nhau và truyền hàm ẩn danh tính thuế 5% để tính tổng tiền đơn hàng ($31.50).</p>
                     <a href="lab08-walkthrough09.html" target="_blank" class="btn-link">Xem bài làm</a>
                 </div>
 
                 <div class="lab-card">
                     <span class="badge">Exercise 8.10</span>
-                    <h3>Tạo đối tượng (Object)</h3>
-                    <p>Tạo đối tượng sản phẩm bằng hàm khởi tạo (constructor) và tính tổng tiền.</p>
+                    <h3>Creating JavaScript Objects</h3>
+                    <p>Tạo đối tượng sản phẩm bằng hàm khởi tạo (constructor) có phương thức tính tổng tiền và xuất thông tin.</p>
                     <a href="lab08-walkthrough10.html" target="_blank" class="btn-link">Xem bài làm</a>
                 </div>
 
                 <div class="lab-card">
                     <span class="badge">Exercise 8.11</span>
-                    <h3>Mảng các đối tượng</h3>
-                    <p>Dùng vòng lặp duyệt danh sách các quốc gia và hiển thị cờ kèm thông tin chi tiết.</p>
+                    <h3>Arrays of Objects</h3>
+                    <p>Duyệt mảng đối tượng countries bằng vòng lặp for...in và hiển thị quốc kỳ kèm thông tin chi tiết.</p>
                     <a href="lab08-walkthrough11.html" target="_blank" class="btn-link">Xem bài làm</a>
                 </div>
             </div>
@@ -74,7 +94,7 @@
     </main>
 
     <footer>
-        <p>Đoàn Doanh Doanh - Lớp 26C3INF50902701</p>
+        <p>© 2026 Đoàn Doanh Doanh - MSSV: 33241026149 | Lớp: 26C3INF50902701</p>
     </footer>
 </body>
 </html>
