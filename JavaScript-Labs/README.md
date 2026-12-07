@@ -6,7 +6,8 @@
 - **Lớp học phần:** 26C3INF50902701
 - **Học phần:** Phát triển ứng dụng Thương mại điện tử
 - **Trường:** Đại học Kinh tế TP. Hồ Chí Minh (UEH)
-- **GitHub cá nhân:** https://github.com
+- **GitHub cá nhân:** https://doanh030501-cell.github.io/Doanh-Doanh---PTUDTMDT/ 
+
 
 ## 2. Mục tiêu thực hiện
 Hoàn thành trọn bộ 03 bài Lab thực hành JavaScript và jQuery để nắm vững cách xử lý logic phía client, thao tác DOM, bắt sự kiện người dùng và ứng dụng vào website Thương mại điện tử.
