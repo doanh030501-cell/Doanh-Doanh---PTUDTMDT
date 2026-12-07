@@ -6,7 +6,8 @@
 - **Lớp học phần:** 26C3INF50902701
 - **Học phần:** Phát triển ứng dụng Thương mại điện tử
 - **Trường:** Đại học Kinh tế TP. Hồ Chí Minh (UEH)
-- **GitHub cá nhân:** https://doanh030501-cell.github.io/Doanh-Doanh---PTUDTMDT/ 
+* **GitHub Repository:** https://github.com
+* **Portfolio / CV cá nhân:** https://doanh030501-cell.github.io/Doanh-Doanh---PTUDTMDT/
 
 
 ## 2. Mục tiêu thực hiện
