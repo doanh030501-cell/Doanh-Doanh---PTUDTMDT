@@ -1,16 +1,13 @@
-$(function () {
-    // chaining handlers
+$(function() {
     $(".panel")
-        .on("mousemove", function (e) {
+        .on("mousemove", function(e) {
             $("#message").html("x=" + e.pageX + " y=" + e.pageY);
         })
-        .on("mouseleave", function (e) {
+        .on("mouseleave", function(e) {
             $("#message").html("goodbye!");
         })
-        .on("click", function () {
+        .on("click", function() {
             $("#message").html("stopped move reporting");
             $(".panel").off("mousemove");
         });
 });
-/* put your event code here */
-
