@@ -1,11 +1,11 @@
 # Thực Hành Chương 4: JavaScript (Lab 08 – Lab 10)
 
 ## 1. Thông tin sinh viên
-- **Họ và tên:** Đoàn Doanh Doanh
-- **Mã số sinh viên:** 33241026149
-- **Lớp học phần:** 26C3INF50902701
-- **Học phần:** Phát triển ứng dụng Thương mại điện tử
-- **Trường:** Đại học Kinh tế TP. Hồ Chí Minh (UEH)
+* **Họ và tên:** Đoàn Doanh Doanh
+* **Mã số sinh viên:** 33241026149
+* **Lớp học phần:** 26C3INF50902701
+* **Học phần:** Phát triển ứng dụng Thương mại điện tử
+* **Trường:** Đại học Kinh tế TP. Hồ Chí Minh (UEH)
 * **GitHub Repository:** https://github.com
 * **Portfolio / CV cá nhân:** https://doanh030501-cell.github.io/Doanh-Doanh---PTUDTMDT/
 
