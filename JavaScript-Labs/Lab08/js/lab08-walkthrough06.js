@@ -1,4 +1,5 @@
-var stringOne = new String("Test");
+var stringOne	=	new	String("Test");
+document.write(stringOne);var stringOne = new String("Test");
 var stringTwo = "Test";
 var stringThree = "Test";
 var stringFour = new String("Test");
