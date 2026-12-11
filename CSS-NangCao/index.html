@@ -245,7 +245,7 @@
             font-weight: 600;
         }
 
-        /* Cột phải: Mục tiêu bài Lab & Kỹ thuật áp dụng căn lưới 2x2 đều tăm tắp */
+        /* Cột phải: Mục tiêu bài Lab & Kỹ thuật áp dụng */
         .hero-stats {
             display: flex;
             flex-direction: column;
@@ -417,7 +417,6 @@
             line-height: 1.5;
         }
 
-        /* Lưới nút 2 cột: tự động trải đều phần tử lẻ ở hàng cuối */
         .btn-grid {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
@@ -436,7 +435,6 @@
             transition: transform 0.2s ease, box-shadow 0.2s ease;
         }
 
-        /* Nút lẻ cuối cùng tự động chiếm trọn chiều ngang 2 cột cho cân đối */
         .ex-action:last-child:nth-child(odd) {
             grid-column: span 2;
         }
@@ -485,7 +483,7 @@
             color: #fff;
         }
 
-        /* 5. Phần Kiến thức đã học (Bento Card + Hiệu ứng lướt ánh sáng) */
+        /* 5. Phần Kiến thức đã học */
         .knowledge-section {
             margin-bottom: 28px;
             animation: fadeUp 0.85s ease-out 0.3s both;
@@ -841,7 +839,7 @@
             </div>
         </section>
 
-        <!-- Khu vực danh sách bài tập + Bộ lọc -->
+        <!-- Khu vực danh sách đầy đủ 6 thẻ bài tập (Exercise 7.1 – 7.19) -->
         <section>
             <div class="section-header">
                 <h2>Danh Sách Bài Thực Hành Lab 07 (Nhấn 👁 để xem nhanh)</h2>
@@ -855,7 +853,7 @@
             </div>
 
             <div class="lab-grid" id="labGrid">
-                <!-- Card 1 -->
+                <!-- Card 1: Exercise 7.1 - 7.4 -->
                 <div class="lab-card" data-category="position">
                     <div>
                         <div class="card-top">
@@ -866,7 +864,79 @@
                         <p>Chỉnh cách hiển thị hàng ngang/dọc bằng display, dời vị trí ảnh bằng relative/absolute và xếp lớp bằng z-index.</p>
                     </div>
                     <div class="btn-grid">
-                                                <div class="ex-action">
+                        <div class="ex-action">
+                            <a href="Lab07/lab07-exercise01.html" target="_blank" class="ex-link">Exercise 7.1</a>
+                            <button class="preview-trigger" title="Xem nhanh Exercise 7.1" onclick="openPreview('Lab07/lab07-exercise01.html', 'Exercise 7.1 - Document Flow')">👁</button>
+                        </div>
+                        <div class="ex-action">
+                            <a href="Lab07/lab07-exercise02.html" target="_blank" class="ex-link">Exercise 7.2</a>
+                            <button class="preview-trigger" title="Xem nhanh Exercise 7.2" onclick="openPreview('Lab07/lab07-exercise02.html', 'Exercise 7.2 - Relative Positioning')">👁</button>
+                        </div>
+                        <div class="ex-action">
+                            <a href="Lab07/lab07-exercise03.html" target="_blank" class="ex-link">Exercise 7.3</a>
+                            <button class="preview-trigger" title="Xem nhanh Exercise 7.3" onclick="openPreview('Lab07/lab07-exercise03.html', 'Exercise 7.3 - Absolute Positioning')">👁</button>
+                        </div>
+                        <div class="ex-action">
+                            <a href="Lab07/lab07-exercise04.html" target="_blank" class="ex-link">Exercise 7.4</a>
+                            <button class="preview-trigger" title="Xem nhanh Exercise 7.4" onclick="openPreview('Lab07/lab07-exercise04.html', 'Exercise 7.4 - Stacking Using Z-Index')">👁</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: Exercise 7.5 - 7.9 -->
+                <div class="lab-card" data-category="position">
+                    <div>
+                        <div class="card-top">
+                            <span class="badge">Exercise 7.5 – 7.9</span>
+                            <span class="topic-pill">Float &amp; Nhãn ảnh</span>
+                        </div>
+                        <h3>Đẩy Ảnh Sang Bên &amp; Gắn Nhãn</h3>
+                        <p>Cho chữ bao quanh ảnh bằng float, ngắt dòng xuống hàng bằng clear và đặt chú thích, nhãn NEW đè lên góc ảnh.</p>
+                    </div>
+                    <div class="btn-grid">
+                        <div class="ex-action">
+                            <a href="Lab07/lab07-exercise05.html" target="_blank" class="ex-link">Exercise 7.5</a>
+                            <button class="preview-trigger" title="Xem nhanh Exercise 7.5" onclick="openPreview('Lab07/lab07-exercise05.html', 'Exercise 7.5 - Floating Elements')">👁</button>
+                        </div>
+                        <div class="ex-action">
+                            <a href="Lab07/lab07-exercise06.html" target="_blank" class="ex-link">Exercise 7.6</a>
+                            <button class="preview-trigger" title="Xem nhanh Exercise 7.6" onclick="openPreview('Lab07/lab07-exercise06.html', 'Exercise 7.6 - Floating in a Container')">👁</button>
+                        </div>
+                        <div class="ex-action">
+                            <a href="Lab07/lab07-exercise07.html" target="_blank" class="ex-link">Exercise 7.7</a>
+                            <button class="preview-trigger" title="Xem nhanh Exercise 7.7" onclick="openPreview('Lab07/lab07-exercise07.html', 'Exercise 7.7 - Floating Multiple Items')">👁</button>
+                        </div>
+                        <div class="ex-action">
+                            <a href="Lab07/lab07-exercise08.html" target="_blank" class="ex-link">Exercise 7.8</a>
+                            <button class="preview-trigger" title="Xem nhanh Exercise 7.8" onclick="openPreview('Lab07/lab07-exercise08.html', 'Exercise 7.8 - Floating and Clearing')">👁</button>
+                        </div>
+                        <div class="ex-action">
+                            <a href="Lab07/lab07-exercise09.html" target="_blank" class="ex-link">Exercise 7.9</a>
+                            <button class="preview-trigger" title="Xem nhanh Exercise 7.9" onclick="openPreview('Lab07/lab07-exercise09.html', 'Exercise 7.9 - Using Positioning')">👁</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3: Exercise 7.10 - 7.13 (Tách riêng 7.12 và 7.13) -->
+                <div class="lab-card" data-category="responsive">
+                    <div>
+                        <div class="card-top">
+                            <span class="badge">Exercise 7.10 – 7.13</span>
+                            <span class="topic-pill">Responsive</span>
+                        </div>
+                        <h3>Chia Cột &amp; Tương Thích Điện Thoại</h3>
+                        <p>Tạo bố cục 2 cột, 3 cột cho trang web; tự động đổi sang giao diện 1 cột và menu chọn gọn trên màn hình nhỏ.</p>
+                    </div>
+                    <div class="btn-grid">
+                        <div class="ex-action">
+                            <a href="Lab07/lab07-exercise10.html" target="_blank" class="ex-link">Exercise 7.10</a>
+                            <button class="preview-trigger" title="Xem nhanh Exercise 7.10" onclick="openPreview('Lab07/lab07-exercise10.html', 'Exercise 7.10 - Two-Column Layout')">👁</button>
+                        </div>
+                        <div class="ex-action">
+                            <a href="Lab07/lab07-exercise11.html" target="_blank" class="ex-link">Exercise 7.11</a>
+                            <button class="preview-trigger" title="Xem nhanh Exercise 7.11" onclick="openPreview('Lab07/lab07-exercise11.html', 'Exercise 7.11 - Three-Column Layout')">👁</button>
+                        </div>
+                        <div class="ex-action">
                             <a href="Lab07/lab07-exercise12.html" target="_blank" class="ex-link">Exercise 7.12</a>
                             <button class="preview-trigger" title="Xem nhanh Exercise 7.12" onclick="openPreview('Lab07/lab07-exercise12.html', 'Exercise 7.12 - Media Queries')">👁</button>
                         </div>
@@ -877,7 +947,7 @@
                     </div>
                 </div>
 
-                <!-- Card 4 -->
+                <!-- Card 4: Exercise 7.14 - 7.16 -->
                 <div class="lab-card" data-category="effects">
                     <div>
                         <div class="card-top">
@@ -903,7 +973,7 @@
                     </div>
                 </div>
 
-                <!-- Card 5 -->
+                <!-- Card 5: Exercise 7.17 - 7.18 -->
                 <div class="lab-card" data-category="effects">
                     <div>
                         <div class="card-top">
@@ -925,7 +995,7 @@
                     </div>
                 </div>
 
-                <!-- Card 6 -->
+                <!-- Card 6: Exercise 7.19 -->
                 <div class="lab-card" data-category="bootstrap">
                     <div>
                         <div class="card-top">
@@ -1077,4 +1147,3 @@
     </script>
 </body>
 </html>
-
