@@ -1,0 +1,30 @@
+/* Lab 07.19: Using Bootstrap */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 24px;
+  color: #243247;
+  background: #f4f7fb;
+  font: 16px/1.55 Arial, sans-serif;
+}
+.page-header, main, footer { width: min(100%, 900px); margin: 0 auto 24px; }
+.page-header, .demo {
+  padding: 24px;
+  border: 1px solid #dbe3ed;
+  border-radius: 12px;
+  background: #fff;
+}
+.eyebrow { color: #55708f; font-size: .85rem; text-transform: uppercase; letter-spacing: .08em; }
+h1, h2 { color: #174a7e; }
+a { color: #075db5; }
+.stage { position: relative; min-height: 180px; padding: 18px; border: 1px dashed #8da4be; border-radius: 8px; background: #f8fafc; }
+.sample { width: 110px; min-height: 64px; display: grid; place-items: center; border-radius: 8px; background: #b9ddff; color: #153e75; font-weight: 700; }
+.sample-two { background: #c5f0d2; }
+.sample-three { background: #ffe0a8; }
+.stage { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; } .sample { width: auto; } .sample-two, .sample-three { display: none; }
+@media (max-width: 600px) {
+  body { padding: 12px; }
+  .stage { grid-template-columns: 1fr; }
+  .sample { max-width: 100%; }
+}
+
