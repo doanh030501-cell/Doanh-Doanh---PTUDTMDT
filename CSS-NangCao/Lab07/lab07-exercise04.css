@@ -8,7 +8,6 @@ figure {
     position: absolute;
     z-index: -1;
 }
-
 figcaption {
     font-size: 1.25em;
     background-color: yellow;

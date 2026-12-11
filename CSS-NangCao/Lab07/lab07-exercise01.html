@@ -1,31 +1,43 @@
-<!doctype html>
-<html lang="vi">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Lab 07.1 - Document Flow</title>
-  <link rel="stylesheet" href="lab07-exercise01.css">
+   <meta charset="utf-8">
+   <title>Share Your Travels -- New York - Central Park</title>
+   <link rel="stylesheet" href="lab07-exercise01.css" />
 </head>
 <body>
-  <header class="page-header">
-    <p class="eyebrow">HTML-NangCao / Lab07</p>
-    <h1>Bài 7.1: Document Flow</h1>
-    <p>Tìm hiểu cách các phần tử khối xếp nối tiếp theo luồng tài liệu tự nhiên.</p>
-    <a href="../index.html">← Về trang chủ HTML-NangCao</a>
-  </header>
-  <main>
-    <section class="demo flow" aria-label="Minh họa Document Flow">
-      <h2>Minh họa</h2>
-      <div class="stage">
-        <div class="sample sample-one">Mục 1</div>
-        
-        
-        
-        
+<header>
+  <h1>Share Your <span>Travels</span></h1>
+  <nav>
+    <ul>
+	  <li><a href="#">Description</a></li>
+	  <li><a href="#related">Related Photos</a></li>
+	  <li><a href="#">Reviews</a></li>
+    </ul> 
+  </nav>
+</header>
+<main>
+   <h2>Camille Bernard's Posts</h1>
+   <div class="entry">
+      <div>
+         <img src="images/travel/9498358806.jpg" alt="Duomo, Florence" />
+         <img src="images/travel/9504449928.jpg" alt="Santo Spirito, Florence" />
+         <img src="images/travel/9494472443.jpg" alt="Santa Maria della Salute, Venice" />
+         <img src="images/travel/9498386718.jpg" alt="St. Peter's Piazza, Rome" />
+         <img src="images/travel/9504609042.jpg" alt="Pazzi Chapel, Florence" />
       </div>
-      <p>Các khối nằm theo thứ tự trong luồng tài liệu.</p>
-    </section>
-  </main>
-  <footer><a href="lab07-exercise19.html">Đi tới bài cuối</a></footer>
+      <div class="entryContent">
+         <h3>Italy Tour</h3>
+         <p>Ma quande lingues coalesce, li grammatica del resultant lingue es plu simplic e regulari quam ti del coalescent lingues. Li nov lingua franca va esser plu simplic e regulari quam li existent Europan lingues. It va esser tam simplic quam Occidental in fact, it va esser Occidental. Omnicos directe al desirabilite de un nov lingua franca: On refusa continuar payar custosi traductores. At solmen va esser necessi far uniform grammatica, pronunciation e plu sommun paroles.</p>
+      </div>
+      <div class="right">
+         <a href="#" class="linkbutton">Read More</a>
+      </div>      
+   </div>
+</main>
+<footer>
+  <p><a href="#">Home</a> | <a href="#">Browse</a> | <a href="#">Search</a></p>
+  <p><em>Copyright &copy; 2015 Share Your Travels</em></p>
+</footer>
 </body>
 </html>

@@ -1,31 +1,53 @@
-<!doctype html>
-<html lang="vi">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Lab 07.12 - Media Queries + Viewport</title>
-  <link rel="stylesheet" href="lab07-exercise12.css">
+<!DOCTYPE html>
+<html lang="en">
+<head lang="en">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width" />
+    <title>Chapter 7</title>
+    <link rel="stylesheet" href="lab07-exercise12-mobile.css" media="screen and (max-width:480px)" />
+    <link rel="stylesheet" href="lab07-exercise12-desktop.css" media="screen and (min-width:481px)" />
 </head>
 <body>
-  <header class="page-header">
-    <p class="eyebrow">HTML-NangCao / Lab07</p>
-    <h1>Bài 7.12: Media Queries + Viewport</h1>
-    <p>Dùng media query để đổi bố cục theo kích thước màn hình.</p>
-    <a href="../index.html">← Về trang chủ HTML-NangCao</a>
-  </header>
-  <main>
-    <section class="demo media-query" aria-label="Minh họa Media Queries + Viewport">
-      <h2>Minh họa</h2>
-      <div class="stage">
-        <div class="sample sample-one">Mục 1</div>
-        
-        
-        
-        
-      </div>
-      <p>Thu nhỏ cửa sổ để xem bố cục và màu nền thay đổi.</p>
-    </section>
-  </main>
-  <footer><a href="lab07-exercise11.html">Bài trước</a></footer>
+    <main>
+        <header>
+            <h1>Share Your Travels</h1>
+            <p>let us know where you've been</p>
+        </header>
+        <div id="container">
+            <nav>
+                <h3>Navigation</h3>
+                <ul>
+                    <li><a href="#">Australia</a></li>
+                    <li><a href="#">Belgium</a></li>
+                    <li><a href="#">Canada</a></li>
+                    <li><a href="#">France</a></li>
+                    <li><a href="#">United Kingdom</a></li>
+                    <li><a href="#">United States</a></li>
+                </ul>
+                <select>
+                    <option>Australia</option>
+                    <option>Belgium</option>
+                    <option>Canada</option>
+                    <option>France</option>
+                    <option>United Kingdom</option>
+                    <option>United States</option>
+                </select>
+            </nav>
+            <div id="main">
+                <article>
+                    <h2>New York - Central Park</h2>
+                    <p>Photo by Randy Connolly</p>
+                    <figure>
+                        <img src="images/central-park.jpg" alt="Central Park" />
+                        <figcaption>Conservatory Pond in Central Park</figcaption>
+                    </figure>
+                    <p>This photo of Conservatory Pond in <a href="http://centralpark.com">Central Park</a> in <a href="newyork.html">New York City</a> was taken on October 22, 2011 with a Canon EOS 30D camera.</p>
+                </article>
+            </div>
+        </div>
+        <footer>
+            <p>Copyright &copy; 2017 Share Your Travels</p>
+        </footer>
+    </main>
 </body>
 </html>

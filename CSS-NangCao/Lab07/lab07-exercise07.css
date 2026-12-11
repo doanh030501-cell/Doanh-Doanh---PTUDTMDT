@@ -1,3 +1,9 @@
+article {
+    background-color: #EDEDDD;
+    margin-left: 100px;
+    margin-right: 100px;
+    padding: 10px;
+}
 figure {
     border: 1pt solid #262626;
     background-color: #c1c1c1;
