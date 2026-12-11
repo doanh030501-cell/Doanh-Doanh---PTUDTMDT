@@ -27,8 +27,3 @@ div#main {
 figure img {
     max-width: 100%;
 }
-nav ul { display: none; }
-nav select {
-    display: inline-block;
-    width: 90%;
-}

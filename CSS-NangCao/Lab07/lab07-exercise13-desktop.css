@@ -1,0 +1,30 @@
+﻿body {
+    font-family: Georgia, Cambria, "Times New Roman", serif;
+    font-size: 100%;
+    background-color: #EDEBE8;
+}
+header, footer {
+    color: white;
+    background-color: #262626;
+    padding: 0.5em;
+}
+main {
+    width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: white;
+}
+div#main {
+    padding: 0.5em;
+    margin-left: 12em;
+}
+nav {
+    color: white;
+    background-color: #A9A9A9;
+    padding: 0.5em;
+    width: 10em;
+    float: left;
+}
+nav select {
+    display: none;
+}

@@ -4,7 +4,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Thực Hành Chương 5: CSS Nâng Cao - Đoàn Doanh Doanh</title>
-    <!-- Nhúng thư viện hiệu ứng Animate.css -->
     <link rel="stylesheet" href="https://cloudflare.com"/>
     <style>
         :root {
@@ -24,7 +23,6 @@
             padding: 0;
         }
 
-        /* Định nghĩa các Keyframes hiệu ứng CSS3 */
         @keyframes fadeUp {
             from {
                 opacity: 0;
@@ -66,7 +64,6 @@
             overflow-x: hidden;
         }
 
-        /* Hiệu ứng quầng sáng nền trôi nhẹ */
         body::before, body::after {
             content: "";
             position: fixed;
@@ -92,7 +89,7 @@
             animation-delay: -5s;
         }
 
-        /* 1. Thanh điều hướng liên kết các trang thực hành */
+        /* 1. Thanh điều hướng căn giữa gọn gàng */
         .top-nav {
             position: sticky;
             top: 12px;
@@ -107,39 +104,26 @@
             border-radius: 50px;
             box-shadow: 0 8px 25px rgba(126, 107, 196, 0.12);
             display: flex;
-            justify-content: space-between;
+            justify-content: center;
             align-items: center;
             flex-wrap: wrap;
             gap: 10px;
             animation: fadeUp 0.5s ease-out both;
         }
 
-        .brand-logo {
-            font-weight: 800;
-            font-size: 1.05rem;
-            background: linear-gradient(90deg, var(--pink-main), var(--purple-main));
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            text-decoration: none;
-            transition: transform 0.25s ease;
-        }
-
-        .brand-logo:hover {
-            transform: scale(1.04);
-        }
-
         .nav-links {
             display: flex;
-            gap: 8px;
+            gap: 10px;
             flex-wrap: wrap;
+            justify-content: center;
         }
 
         .nav-links a {
             text-decoration: none;
             color: var(--text-muted);
-            font-size: 0.88rem;
+            font-size: 0.9rem;
             font-weight: 600;
-            padding: 6px 14px;
+            padding: 6px 16px;
             border-radius: 20px;
             transition: all 0.25s ease;
         }
@@ -212,7 +196,6 @@
             display: block;
         }
 
-        /* Hiệu ứng chữ tiêu đề kết hợp Animate.css & Transition */
         .hero-profile h1 {
             font-size: 1.72rem;
             font-weight: 800;
@@ -262,7 +245,7 @@
             font-weight: 600;
         }
 
-        /* Cột phải: Mục tiêu bài Lab & Kỹ thuật áp dụng */
+        /* Cột phải: Mục tiêu bài Lab & Kỹ thuật áp dụng căn lưới 2x2 đều tăm tắp */
         .hero-stats {
             display: flex;
             flex-direction: column;
@@ -295,10 +278,10 @@
         }
 
         .ecom-badge-list {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-            margin-top: 10px;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            margin-top: 12px;
         }
 
         .ecom-tag {
@@ -306,8 +289,12 @@
             color: #c24675;
             font-size: 0.8rem;
             font-weight: 600;
-            padding: 5px 11px;
-            border-radius: 8px;
+            padding: 8px 10px;
+            border-radius: 10px;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
             transition: all 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
             cursor: default;
         }
@@ -315,7 +302,7 @@
         .ecom-tag:hover {
             background: linear-gradient(135deg, var(--pink-main), var(--purple-main));
             color: #fff;
-            transform: translateY(-3px) scale(1.04);
+            transform: translateY(-3px) scale(1.02);
             box-shadow: 0 4px 10px rgba(229, 115, 153, 0.28);
         }
 
@@ -361,7 +348,7 @@
             box-shadow: 0 5px 14px rgba(229, 115, 153, 0.32);
         }
 
-        /* 4. Lưới thẻ bài tập 3 cột */
+        /* 4. Lưới thẻ bài tập 3 cột đồng nhất */
         .lab-grid {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
@@ -420,16 +407,17 @@
             font-size: 1.06rem;
             color: var(--text-main);
             margin-bottom: 8px;
+            line-height: 1.35;
         }
 
         .lab-card p {
             font-size: 0.88rem;
             color: var(--text-muted);
-            margin-bottom: 16px;
+            margin-bottom: 18px;
             line-height: 1.5;
         }
 
-        /* Nút chia đều 2 cột + hiệu ứng nảy nhẹ */
+        /* Lưới nút 2 cột: tự động trải đều phần tử lẻ ở hàng cuối */
         .btn-grid {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
@@ -446,6 +434,11 @@
             overflow: hidden;
             height: 36px;
             transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        /* Nút lẻ cuối cùng tự động chiếm trọn chiều ngang 2 cột cho cân đối */
+        .ex-action:last-child:nth-child(odd) {
+            grid-column: span 2;
         }
 
         .ex-action:hover {
@@ -472,7 +465,7 @@
         }
 
         .preview-trigger {
-            width: 30px;
+            width: 32px;
             height: 36px;
             border: none;
             border-left: 1px solid #f7c6d7;
@@ -492,7 +485,7 @@
             color: #fff;
         }
 
-        /* 5. Phần Kiến thức đã học (Bento Card + Hiệu ứng lướt ánh sáng Shine) */
+        /* 5. Phần Kiến thức đã học (Bento Card + Hiệu ứng lướt ánh sáng) */
         .knowledge-section {
             margin-bottom: 28px;
             animation: fadeUp 0.85s ease-out 0.3s both;
@@ -533,7 +526,6 @@
             transition: width 0.3s ease, opacity 0.3s ease;
         }
 
-        /* Dải ánh sáng lướt chéo khi hover */
         .knowledge-card::after {
             content: "";
             position: absolute;
@@ -782,7 +774,7 @@
         }
 
         @media (max-width: 560px) {
-            .lab-grid, .knowledge-grid {
+            .lab-grid, .knowledge-grid, .ecom-badge-list {
                 grid-template-columns: 1fr;
             }
             .knowledge-card,
@@ -799,9 +791,8 @@
 </head>
 <body>
 
-    <!-- Thanh điều hướng liên kết các trang thực hành -->
+    <!-- Thanh điều hướng căn giữa gọn gàng -->
     <nav class="top-nav">
-        <a href="../index.html" class="brand-logo">✦ DoanhDoanh.UEH</a>
         <div class="nav-links">
             <a href="../index.html">CV Cá Nhân</a>
             <a href="../CSS-CoBan/index.html">CSS Cơ Bản</a>
@@ -843,9 +834,8 @@
                     <div class="ecom-badge-list">
                         <span class="ecom-tag">Gắn nhãn NEW chồng ảnh</span>
                         <span class="ecom-tag">Chia bố cục 2–3 cột</span>
-                        <span class="ecom-tag">Tự đổi menu trên điện thoại</span>
-                        <span class="ecom-tag">Hiệu ứng phóng to khi rê chuột</span>
-                        <span class="ecom-tag">Chia lưới sản phẩm Bootstrap</span>
+                        <span class="ecom-tag">Menu mobile thông minh</span>
+                        <span class="ecom-tag">Lưới sản phẩm Bootstrap</span>
                     </div>
                 </div>
             </div>
@@ -876,85 +866,13 @@
                         <p>Chỉnh cách hiển thị hàng ngang/dọc bằng display, dời vị trí ảnh bằng relative/absolute và xếp lớp bằng z-index.</p>
                     </div>
                     <div class="btn-grid">
-                        <div class="ex-action">
-                            <a href="Lab07/lab07-exercise01.html" target="_blank" class="ex-link">Exercise 7.1</a>
-                            <button class="preview-trigger" title="Xem nhanh Exercise 7.1" onclick="openPreview('Lab07/lab07-exercise01.html', 'Exercise 7.1 - Document Flow')">👁</button>
-                        </div>
-                        <div class="ex-action">
-                            <a href="Lab07/lab07-exercise02.html" target="_blank" class="ex-link">Exercise 7.2</a>
-                            <button class="preview-trigger" title="Xem nhanh Exercise 7.2" onclick="openPreview('Lab07/lab07-exercise02.html', 'Exercise 7.2 - Relative Positioning')">👁</button>
-                        </div>
-                        <div class="ex-action">
-                            <a href="Lab07/lab07-exercise03.html" target="_blank" class="ex-link">Exercise 7.3</a>
-                            <button class="preview-trigger" title="Xem nhanh Exercise 7.3" onclick="openPreview('Lab07/lab07-exercise03.html', 'Exercise 7.3 - Absolute Positioning')">👁</button>
-                        </div>
-                        <div class="ex-action">
-                            <a href="Lab07/lab07-exercise04.html" target="_blank" class="ex-link">Exercise 7.4</a>
-                            <button class="preview-trigger" title="Xem nhanh Exercise 7.4" onclick="openPreview('Lab07/lab07-exercise04.html', 'Exercise 7.4 - Stacking Using Z-Index')">👁</button>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Card 2 -->
-                <div class="lab-card" data-category="position">
-                    <div>
-                        <div class="card-top">
-                            <span class="badge">Exercise 7.5 – 7.9</span>
-                            <span class="topic-pill">Float &amp; Nhãn ảnh</span>
-                        </div>
-                        <h3>Đẩy Ảnh Sang Bên &amp; Gắn Nhãn</h3>
-                        <p>Cho chữ bao quanh ảnh bằng float, ngắt dòng xuống hàng bằng clear và đặt chú thích, nhãn NEW đè lên góc ảnh.</p>
-                    </div>
-                    <div class="btn-grid">
-                        <div class="ex-action">
-                            <a href="Lab07/lab07-exercise05.html" target="_blank" class="ex-link">Exercise 7.5</a>
-                            <button class="preview-trigger" title="Xem nhanh Exercise 7.5" onclick="openPreview('Lab07/lab07-exercise05.html', 'Exercise 7.5 - Floating Elements')">👁</button>
-                        </div>
-                        <div class="ex-action">
-                            <a href="Lab07/lab07-exercise06.html" target="_blank" class="ex-link">Exercise 7.6</a>
-                            <button class="preview-trigger" title="Xem nhanh Exercise 7.6" onclick="openPreview('Lab07/lab07-exercise06.html', 'Exercise 7.6 - Floating in a Container')">👁</button>
-                        </div>
-                        <div class="ex-action">
-                            <a href="Lab07/lab07-exercise07.html" target="_blank" class="ex-link">Exercise 7.7</a>
-                            <button class="preview-trigger" title="Xem nhanh Exercise 7.7" onclick="openPreview('Lab07/lab07-exercise07.html', 'Exercise 7.7 - Floating Multiple Items')">👁</button>
-                        </div>
-                        <div class="ex-action">
-                            <a href="Lab07/lab07-exercise08.html" target="_blank" class="ex-link">Exercise 7.8</a>
-                            <button class="preview-trigger" title="Xem nhanh Exercise 7.8" onclick="openPreview('Lab07/lab07-exercise08.html', 'Exercise 7.8 - Floating and Clearing')">👁</button>
-                        </div>
-                        <div class="ex-action">
-                            <a href="Lab07/lab07-exercise09.html" target="_blank" class="ex-link">Exercise 7.9</a>
-                            <button class="preview-trigger" title="Xem nhanh Exercise 7.9" onclick="openPreview('Lab07/lab07-exercise09.html', 'Exercise 7.9 - Using Positioning')">👁</button>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Card 3 -->
-                <div class="lab-card" data-category="responsive">
-                    <div>
-                        <div class="card-top">
-                            <span class="badge">Exercise 7.10 – 7.13</span>
-                            <span class="topic-pill">Responsive</span>
-                        </div>
-                        <h3>Chia Cột &amp; Tương Thích Điện Thoại</h3>
-                        <p>Tạo bố cục 2 cột, 3 cột cho trang web; tự động đổi sang giao diện 1 cột và menu chọn gọn trên màn hình nhỏ.</p>
-                    </div>
-                    <div class="btn-grid">
-                        <div class="ex-action">
-                            <a href="Lab07/lab07-exercise10.html" target="_blank" class="ex-link">Exercise 7.10</a>
-                            <button class="preview-trigger" title="Xem nhanh Exercise 7.10" onclick="openPreview('Lab07/lab07-exercise10.html', 'Exercise 7.10 - Two-Column Layout')">👁</button>
-                        </div>
-                        <div class="ex-action">
-                            <a href="Lab07/lab07-exercise11.html" target="_blank" class="ex-link">Exercise 7.11</a>
-                            <button class="preview-trigger" title="Xem nhanh Exercise 7.11" onclick="openPreview('Lab07/lab07-exercise11.html', 'Exercise 7.11 - Three-Column Layout')">👁</button>
-                        </div>
-                        <div class="ex-action">
+                                                <div class="ex-action">
                             <a href="Lab07/lab07-exercise12.html" target="_blank" class="ex-link">Exercise 7.12</a>
                             <button class="preview-trigger" title="Xem nhanh Exercise 7.12" onclick="openPreview('Lab07/lab07-exercise12.html', 'Exercise 7.12 - Media Queries')">👁</button>
                         </div>
                         <div class="ex-action">
-                            <a href="Lab07/lab07-exercise12.html" target="_blank" class="ex-link">Exercise 7.13</a>
-                            <button class="preview-trigger" title="Xem nhanh Exercise 7.13" onclick="openPreview('Lab07/lab07-exercise12.html', 'Exercise 7.13 - Setting the Viewport')">👁</button>
+                            <a href="Lab07/lab07-exercise13.html" target="_blank" class="ex-link">Exercise 7.13</a>
+                            <button class="preview-trigger" title="Xem nhanh Exercise 7.13" onclick="openPreview('Lab07/lab07-exercise13.html', 'Exercise 7.13 - Setting the Viewport')">👁</button>
                         </div>
                     </div>
                 </div>
@@ -1027,7 +945,7 @@
             </div>
         </section>
 
-        <!-- Mục Kiến thức đã học (Chia 5 thẻ Bento + Hiệu ứng lướt ánh sáng) -->
+        <!-- Mục Kiến thức đã học -->
         <section class="knowledge-section">
             <div class="section-header">
                 <h2>Những Kiến Thức Đã Học Được</h2>
