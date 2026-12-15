@@ -1068,82 +1068,18 @@
             <h2>Cảm Nhận &amp; Tự Đánh Giá Sau Bài Lab</h2>
             <div class="eval-grid">
                 <div class="eval-block">
-                    <span class="eval-badge pink">✓ Kết quả nắm vững</span>
-                    <p>Sau khi hoàn thành 19 bài thực hành của Lab 07, có thể hiểu rõ hơn cách sử dụng CSS để sắp xếp và thiết kế giao diện website. Qua bài Lab này, nắm chắc hơn cách CSS hoạt động và biết cách vận dụng các thuộc tính đã học để thiết kế giao diện đẹp mắt, dễ nhìn hơn.</p>
+                    <span class="eval-badge pink">✓ Kiến thức nắm vững</span>
+                    <p>Qua 19 bài thực hành của Lab 07, em hiểu rõ cách kiểm soát vị trí các khối trên web (dùng <code>position</code>, <code>float</code>), chia bố cục nhiều cột và làm giao diện tự co giãn cho điện thoại (responsive). Ngoài ra, em còn biết thêm hiệu ứng chuyển động (<code>transition</code>, <code>animation</code>) và dùng Bootstrap để dựng khung web nhanh hơn.</p>
                 </div>
 
                 <div class="eval-block">
                     <span class="eval-badge purple">⚡ Khó khăn &amp; Khắc phục</span>
-                    <p>Trong quá trình làm bài, phần <code>position</code> và <code>z-index</code> khá khó vì đôi lúc các phần tử bị lệch vị trí khi chưa đặt khung cha làm mốc. Tuy nhiên, sau khi thử làm và chỉnh sửa nhiều lần qua từng bước, cách sử dụng các thuộc tính này đã trở nên rõ ràng và dễ hiểu hơn.</p>
+                    <p>Qua 19 bài thực hành của Lab 07, em hiểu rõ cách sắp xếp vị trí các khối (dùng <code>position</code>, <code>float</code>), chia bố cục nhiều cột và làm giao diện tự co giãn cho điện thoại. Ngoài ra, em còn biết tạo hiệu ứng chuyển động mượt mà và dùng Bootstrap để dựng khung web nhanh hơn.</p>
                 </div>
 
                 <div class="eval-block">
-                    <span class="eval-badge pink">🛍️ Ứng dụng thực tế</span>
-                    <p>Phần hữu ích nhất là các bài thiết kế giao diện trên điện thoại và sử dụng Bootstrap. Những kiến thức này áp dụng trực tiếp vào đồ án website thương mại điện tử như chia sản phẩm thành nhiều cột, chỉnh giao diện khớp với điện thoại, thêm nhãn khuyến mãi lên ảnh và tạo hiệu ứng khi rê chuột vào sản phẩm.</p>
+                    <span class="eval-badge pink">🛍️ Phần thích nhất &amp; Ứng dụng</span>
+                    <p>Em thích nhất phần bộ lọc màu hình ảnh (CSS <code>filter</code> ở Exercise 7.17) vì chỉ cần vài dòng CSS ngắn gọn là có thể biến đổi tông màu, độ mờ, trắng đen trực tiếp trên web mà không cần chỉnh sửa ảnh trước. Kết hợp cùng responsive và Bootstrap, dễ dàng ứng dụng vào đồ án web bán hàng để làm nổi bật ảnh sản phẩm khi khách hàng rê chuột vào.</p>
                 </div>
             </div>
         </section>
-
-        <footer>
-            <p>&copy; 2026 Đoàn Doanh Doanh (33241026149) – Lớp 26C3INF50902701 – Đại học Kinh tế TP.HCM (UEH)</p>
-        </footer>
-    </div>
-
-    <!-- Modal Xem nhanh kết quả bài tập -->
-    <div class="modal-backdrop" id="previewModal" onclick="if(event.target===this) closePreview()">
-        <div class="modal-window">
-            <div class="modal-toolbar">
-                <strong id="modalTitle">Xem trước bài thực hành</strong>
-                <div class="modal-controls">
-                    <button class="tool-btn" onclick="setViewport('desktop')">🖥 Desktop</button>
-                    <button class="tool-btn" onclick="setViewport('mobile')">📱 Mobile (412px)</button>
-                    <a id="openNewTabBtn" href="#" target="_blank" class="tool-btn">↗ Mở tab mới</a>
-                    <button class="tool-btn" onclick="closePreview()">✕ Đóng</button>
-                </div>
-            </div>
-            <div class="iframe-container">
-                <iframe id="previewFrame" src=""></iframe>
-            </div>
-        </div>
-    </div>
-
-    <script>
-        function filterCards(category, btn) {
-            document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-            btn.classList.add('active');
-            document.querySelectorAll('.lab-card').forEach(card => {
-                if (category === 'all' || card.dataset.category === category) {
-                    card.classList.remove('hidden');
-                } else {
-                    card.classList.add('hidden');
-                }
-            });
-        }
-
-        function openPreview(url, title) {
-            const modal = document.getElementById('previewModal');
-            const frame = document.getElementById('previewFrame');
-            document.getElementById('modalTitle').textContent = title;
-            document.getElementById('openNewTabBtn').href = url;
-            frame.classList.remove('mobile-view');
-            frame.src = url;
-            modal.classList.add('open');
-        }
-
-        function setViewport(mode) {
-            const frame = document.getElementById('previewFrame');
-            if (mode === 'mobile') {
-                frame.classList.add('mobile-view');
-            } else {
-                frame.classList.remove('mobile-view');
-            }
-        }
-
-        function closePreview() {
-            const modal = document.getElementById('previewModal');
-            document.getElementById('previewFrame').src = '';
-            modal.classList.remove('open');
-        }
-    </script>
-</body>
-</html>
