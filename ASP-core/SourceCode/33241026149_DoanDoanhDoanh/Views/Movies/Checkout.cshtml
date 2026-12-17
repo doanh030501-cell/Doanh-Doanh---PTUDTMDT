@@ -1,0 +1,44 @@
+@model _33241026149_DoanDoanhDoanh.Models.ShippingDetail
+
+@{
+    ViewData["Title"] = "Thông tin giao hàng";
+}
+
+<h2 class="fw-bold text-primary mb-4">📦 Thông Tin Giao Hàng & Thanh Toán</h2>
+
+<div class="row">
+    <div class="col-md-6">
+        <form asp-action="Checkout" method="post" class="card p-4 shadow-sm">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="mb-3">
+                <label asp-for="FullName" class="form-label fw-bold"></label>
+                <input asp-for="FullName" class="form-control" placeholder="Nhập họ và tên..." />
+                <span asp-validation-for="FullName" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <label asp-for="Phone" class="form-label fw-bold"></label>
+                <input asp-for="Phone" class="form-control" placeholder="Nhập số điện thoại..." />
+                <span asp-validation-for="Phone" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <label asp-for="Email" class="form-label fw-bold"></label>
+                <input asp-for="Email" class="form-control" placeholder="Nhập email nhận thông báo..." />
+                <span asp-validation-for="Email" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <label asp-for="Address" class="form-label fw-bold"></label>
+                <textarea asp-for="Address" class="form-control" rows="2" placeholder="Số nhà, đường, phường/xã, quận/huyện..."></textarea>
+                <span asp-validation-for="Address" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <label asp-for="Note" class="form-label fw-bold"></label>
+                <input asp-for="Note" class="form-control" placeholder="Ghi chú thêm (không bắt buộc)..." />
+            </div>
+            <button type="submit" class="btn btn-success btn-lg w-100">Xác nhận đặt hàng</button>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

@@ -1,0 +1,14 @@
+@using _33241026149_DoanDoanhDoanh.Extension
+@using _33241026149_DoanDoanhDoanh.Models
+@inject IHttpContextAccessor HttpContextAccessor
+
+@{
+    var cart = HttpContextAccessor.HttpContext?.Session.GetObjectFromJson<List<CartItem>>("Cart");
+    int count = cart?.Sum(x => x.Quantity) ?? 0;
+}
+
+<li class="nav-item">
+    <a class="nav-link text-primary fw-bold" asp-controller="Movies" asp-action="Cart">
+        🛒 Giỏ hàng (@count)
+    </a>
+</li>

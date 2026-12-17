@@ -1,0 +1,58 @@
+@model List<_33241026149_DoanDoanhDoanh.Models.CartItem>
+
+@{
+    ViewData["Title"] = "Giỏ hàng của bạn";
+    decimal total = Model?.Sum(x => x.Movie.Price * x.Quantity) ?? 0;
+}
+
+<h2 class="fw-bold text-primary mb-4">🛒 Giỏ Hàng Của Bạn</h2>
+
+@if (Model == null || !Model.Any())
+{
+    <div class="alert alert-info">Giỏ hàng đang trống. Hãy quay lại cửa hàng để chọn hộp nhạc nhé!</div>
+    <a asp-action="Index" class="btn btn-primary">← Tiếp tục mua sắm</a>
+}
+else
+{
+    <table class="table table-bordered align-middle bg-white shadow-sm">
+        <thead class="table-light">
+            <tr>
+                <th>Hình ảnh</th>
+                <th>Sản phẩm</th>
+                <th>Đơn giá</th>
+                <th>Số lượng</th>
+                <th>Thành tiền</th>
+                <th>Thao tác</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td style="width: 90px;">
+                        <img src="@(string.IsNullOrEmpty(item.Movie.ImagePath) ? "/images/no-image.jpg" : item.Movie.ImagePath)"
+                             style="width: 70px; height: 70px; object-fit: cover;" class="rounded" />
+                    </td>
+                    <td class="fw-bold">@item.Movie.Title</td>
+                    <td>@item.Movie.Price.ToString("N0") VNĐ</td>
+                    <td>@item.Quantity</td>
+                    <td class="text-danger fw-bold">@((item.Movie.Price * item.Quantity).ToString("N0")) VNĐ</td>
+                    <td>
+                        <a asp-action="RemoveFromCart" asp-route-id="@item.Movie.Id" class="btn btn-danger btn-sm">Xóa</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="4" class="text-end fw-bold fs-5">Tổng cộng:</td>
+                <td colspan="2" class="text-danger fw-bold fs-5">@total.ToString("N0") VNĐ</td>
+            </tr>
+        </tfoot>
+    </table>
+
+    <div class="d-flex justify-content-between mt-3">
+        <a asp-action="Index" class="btn btn-secondary">← Tiếp tục mua sắm</a>
+        <a asp-action="Checkout" class="btn btn-success btn-lg">Thanh toán ngay →</a>
+    </div>
+}

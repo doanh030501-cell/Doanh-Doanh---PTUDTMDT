@@ -1,0 +1,160 @@
+html {
+  font-size: 14px;
+  position: relative;
+  min-height: 100%;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #FF758F;
+}
+
+/* =========================================================
+   GIAO DIỆN TRẺ TRUNG - SHOP HỘP NHẠC GỖ MINI
+   ========================================================= */
+
+body {
+  margin-bottom: 60px;
+  background-color: #FFFDF9;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #2D3436;
+}
+
+/* Thanh Menu (Navbar) */
+.navbar {
+  background: linear-gradient(90deg, #FF758F 0%, #FF8FA3 100%) !important;
+  box-shadow: 0 4px 12px rgba(255, 117, 143, 0.25);
+  border-bottom: none !important;
+}
+
+.navbar a, .navbar-brand, .nav-link {
+  color: #FFFFFF !important;
+  font-weight: 600 !important;
+}
+
+.nav-link:hover {
+  opacity: 0.85;
+  transform: translateY(-1px);
+}
+
+/* Banner Trang Chủ */
+.hero-banner {
+  background: linear-gradient(135deg, #FFF0F3 0%, #E6FFFA 100%);
+  border-radius: 28px;
+  border: 2px solid #FFD6E0;
+  box-shadow: 0 10px 30px rgba(255, 117, 143, 0.12);
+}
+
+.hero-title {
+  color: #FF4D6D;
+  letter-spacing: 1px;
+}
+
+.hero-subtitle {
+  max-width: 650px;
+  color: #4A5568;
+}
+
+.badge-pastel {
+  background-color: #FF758F;
+  color: #FFFFFF;
+  padding: 6px 18px;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+/* Các thẻ điểm nổi bật ở Trang Chủ */
+.feature-box {
+  background-color: #FFFFFF;
+  border-radius: 20px;
+  border: 2px solid #F1F3F5;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.feature-box:hover {
+  transform: translateY(-5px);
+  border-color: #B2F5EA;
+  box-shadow: 0 10px 20px rgba(56, 178, 172, 0.12);
+}
+
+.feature-icon {
+  font-size: 2.5rem;
+}
+
+.student-credit {
+  background-color: #FFF0F3;
+  border-radius: 15px;
+  color: #590D22;
+  border: 1px dashed #FFB3C1;
+}
+
+/* Nút bấm phong cách Pastel */
+.btn-pastel-pink, .btn-primary {
+  background-color: #FF758F !important;
+  border-color: #FF758F !important;
+  color: #FFFFFF !important;
+  border-radius: 25px !important;
+  font-weight: 600 !important;
+  transition: all 0.2s ease;
+}
+
+.btn-pastel-pink:hover, .btn-primary:hover {
+  background-color: #FF4D6D !important;
+  border-color: #FF4D6D !important;
+  transform: scale(1.03);
+}
+
+.btn-pastel-mint, .btn-success {
+  background-color: #38B2AC !important;
+  border-color: #38B2AC !important;
+  color: #FFFFFF !important;
+  border-radius: 25px !important;
+  font-weight: 600 !important;
+  transition: all 0.2s ease;
+}
+
+.btn-pastel-mint:hover, .btn-success:hover {
+  background-color: #2C7A7B !important;
+  border-color: #2C7A7B !important;
+  transform: scale(1.03);
+}
+
+/* Làm đẹp Thẻ Sản Phẩm ở trang Movies/Index */
+.card {
+  border: 2px solid #F1F3F5 !important;
+  border-radius: 20px !important;
+  background-color: #FFFFFF !important;
+  transition: all 0.25s ease;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-7px);
+  border-color: #FFB3C1 !important;
+  box-shadow: 0 12px 24px rgba(255, 117, 143, 0.18) !important;
+}
+
+.badge {
+  background-color: #38B2AC !important;
+  color: #FFFFFF !important;
+  padding: 6px 12px !important;
+  border-radius: 20px !important;
+  font-weight: 600 !important;
+}
+
+.text-danger {
+  color: #FF4D6D !important;
+}
+
+/* Footer */
+.footer {
+  background-color: #FFF0F3;
+  border-top: 1px solid #FFD6E0 !important;
+  color: #590D22 !important;
+}

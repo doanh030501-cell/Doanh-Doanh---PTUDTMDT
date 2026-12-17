@@ -1,0 +1,13 @@
+@model _33241026149_DoanDoanhDoanh.Models.HoaDon
+
+@{
+    ViewData["Title"] = "Đặt hàng thành công";
+}
+
+<div class="alert alert-success text-center p-5 shadow-sm mt-4">
+    <h1 class="display-5 fw-bold">🎉 Đặt Hàng Thành Công!</h1>
+    <p class="lead mt-3">Cảm ơn <strong>@Model.CustomerName</strong> đã mua sắm tại Cửa Hàng Hộp Nhạc Thủ Công.</p>
+    <p>Mã hóa đơn của bạn là: <span class="badge bg-primary fs-6">#@Model.Id</span> — Tổng tiền: <strong class="text-danger">@Model.TotalAmount.ToString("N0") VNĐ</strong></p>
+    <p class="text-muted">Chúng tôi đã gửi thông tin xác nhận đơn hàng đến email của bạn.</p>
+    <a asp-action="Index" class="btn btn-primary mt-3">← Quay lại trang chủ</a>
+</div>
